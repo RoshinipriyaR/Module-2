@@ -42,11 +42,13 @@ for n in range(rows):
     print()  
 ````
 ## Sample Output
+```
     1 
    1 1 
   1 2 1 
  1 3 3 1 
 1 4 6 4 1 
+````
 
 ## Result
 Thus, the Python program to generate and display Pascal's Triangle for a user-specified number of rows was successfully executed, and the output was verified.
